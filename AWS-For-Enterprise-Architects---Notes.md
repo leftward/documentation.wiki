@@ -1,13 +1,15 @@
 Course videos:
-    https://tripadvisor.udemy.com/course/aws-certified-solutions-architect-associate-saa-c02/learn/lecture/13541142#overview
+    https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c02/learn/lecture/13528316
 
 Course materials:
-    https://courses.datacumulus.com/downloads/certified-solutions-architect-pn9/
+    [TODO Update] https://courses.datacumulus.com/downloads/certified-solutions-architect-pn9/
 
 Course slides:
-    https://media.datacumulus.com/aws-saa/AWS%20Certified%20Solutions%20Architect%20Slides%20v3.6.pdf
+    [TODO Update] https://media.datacumulus.com/aws-saa/AWS%20Certified%20Solutions%20Architect%20Slides%20v3.6.pdf
 
     or tneal/dev/books
+
+[TODO Add course notes to S3 bucket]
 
 
 
