@@ -60,18 +60,22 @@ systemctl enable httpd.service
 ```
 
 ## EC2 instance types
-###On-demand
+
+### On-demand
 Billed per second, the most expensive
+
 ### Reserved instance
 Pay for a year upfront, up tp 75% cheaper than on-demand.
 Ideal for predictably long-running workload like a DB.
 Convertible reserved instance - you can change the EC2 instance type
 Scheduled reserved instance - you only need for scheduled workloads
+
 ### Spot instances
 Up to 90% discount
 They can be lost at any time
 Useful for workloads that are resilient to failure: retryable batch jobs, data analysis, image processing etc.
 Don't use for critical jobs or databases.
+
 ### Dedicated host
 Reserved for 3 years in advance
 You can see sockets and cores  so ideal for core-licensed software (BYOL Bring Your Own License model)
@@ -100,25 +104,25 @@ If you terminate instances without cancelling, they will; re-spawn :-)
 Allows us to automatically choose spot instances with the lowest price.
 A set of spot instances with multiple launch pools.
 Strategies to allocate spot instances:
-# Lowest price - chooses pool with lowest price. Great for short workload
-# Diversified - spread across all pools. Great for higher availability & long workloads.
-# capcacity optimised - pool with optimum capacity for the number of instances.
+* Lowest price - chooses pool with lowest price. Great for short workload
+*  Diversified - spread across all pools. Great for higher availability & long workloads.
+* capcacity optimised - pool with optimum capacity for the number of instances.
 
 
 ## Instance types
-R: lots of RAM
-C: lots of CPU
-M: medium or middle, web app ideal
-I: good I/O e.g. disk
-G: GPU, video rendering of machine learning
-T2/T3: burstable instances.
-T2/T3: unlimited
+* R: lots of RAM
+* C: lots of CPU
+* M: medium or middle, web app ideal
+* I: good I/O e.g. disk
+* G: GPU, video rendering of machine learning
+* T2/T3: burstable instances.
+* T2/T3: unlimited
 
 Much more at www.ec2instances.info
 
 T2/T3 burstable - generate burst credits over time. When bursting, CPU is GREAT. RUn out, it is BAD.
 
-##AMIs
+## AMIs
 AMIs are tied to a region!!!!
 Advantages
 - Preinstalled packages
