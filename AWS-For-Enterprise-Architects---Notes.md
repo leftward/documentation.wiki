@@ -13,7 +13,7 @@ Course slides:
 
 ===========================================
 
-#EC2
+# EC2
 ### SSHing to EC2
 For amazon-linux2 EC2 instances, the username for connecting is ec2-user.
 A typical connect command is
